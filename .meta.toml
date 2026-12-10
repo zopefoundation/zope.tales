@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "2f584c02"
 
 [python]
 with-pypy = true
@@ -15,3 +15,6 @@ with-free-threaded-python = false
 
 [coverage]
 fail-under = 99
+
+[pypi]
+trusted-publishing = true
