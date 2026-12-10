@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.tales"
-version = "7.1.dev0"
+version = "7.1"
 description = "Zope Template Application Language Expression Syntax (TALES)"
 license = "ZPL-2.1"
 classifiers = [
